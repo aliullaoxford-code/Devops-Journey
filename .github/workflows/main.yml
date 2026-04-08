@@ -1,4 +1,4 @@
-name: next-JS build wuth catching and Artifacts
+name: next-JS build with catching and Artifacts
 
 on:
   push:
